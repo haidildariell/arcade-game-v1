@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Moth — an original arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d0518;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    background: #12082e;
+    border: 3px solid #3d1a5e;
+    border-radius: 10px;
+    box-shadow: 0 0 60px rgba(255, 157, 46, 0.25);
+    cursor: crosshair;
+  }
+  #hint {
+    color: #cbb8ff;
+    font-size: 13px;
+    margin-top: 10px;
+    letter-spacing: 0.04em;
+  }
+  #hint b { color: #ffe9b0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint"><b>EMBER MOTH</b> — move with mouse or WASD / arrows &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
